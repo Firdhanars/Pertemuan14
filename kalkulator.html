@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator</title>
+</head>
+<body>
+    <h1>Kalkulator</h1>
+
+    <input type="number" id="nilai1">
+
+    <br>
+    <br>
+
+    <input type="number" id="nilai2">
+
+    <br>
+    <br>    
+
+    <button onclick="tambah()">Tambah</button>
+    <button onclick="kurang()">Kurangkan</button>
+    <button onclick="kali()">Kalikan</button>
+    <button onclick="bagi()">Bagikan</button>
+
+    <h2 id="hasil"></h2>
+
+    <script>
+        function tambah() {
+            let nilai1 = document.getElementById("nilai1").value  
+            let nilai2 = document.getElementById("nilai2").value
+            
+            let hasil = parseInt(nilai1) + parseInt(nilai2)
+            
+            document.getElementById("hasil").innerHTML = hasil
+        }
+
+        function kurang() {
+            let nilai1 = document.getElementById("nilai1").value  
+            let nilai2 = document.getElementById("nilai2").value
+            
+            let hasil = parseInt(nilai1) - parseInt(nilai2)
+            
+            document.getElementById("hasil").innerHTML = hasil
+        }
+
+        function kali() {
+            let nilai1 = document.getElementById("nilai1").value  
+            let nilai2 = document.getElementById("nilai2").value
+            
+            let hasil = parseInt(nilai1) * parseInt(nilai2)
+            
+            document.getElementById("hasil").innerHTML = hasil
+        }
+
+        function bagi() {
+            let nilai1 = document.getElementById("nilai1").value  
+            let nilai2 = document.getElementById("nilai2").value
+            
+            let hasil = parseInt(nilai1) / parseInt(nilai2)
+            
+            document.getElementById("hasil").innerHTML = hasil
+        }
+        
+    </script>
+    
+</body>
+</html>

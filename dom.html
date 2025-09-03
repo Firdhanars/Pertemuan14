@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Javascript</title>
+    
+</head>
+
+<body>
+    <p class="paragraf" id="pertama">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur officia hic consequatur, deleniti ea
+        pariatur voluptatibus ducimus possimus minima animi unde deserunt eos fugiat, fuga voluptates magni
+        exercitationem soluta. Consequatur.
+    </p>
+    <p class="paragraf">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur officia hic consequatur, deleniti ea
+        pariatur voluptatibus ducimus possimus minima animi unde deserunt eos fugiat, fuga voluptates magni
+        exercitationem soluta. Consequatur.
+    </p>
+    <p class="paragraf">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur officia hic consequatur, deleniti ea
+        pariatur voluptatibus ducimus possimus minima animi unde deserunt eos fugiat, fuga voluptates magni
+        exercitationem soluta. Consequatur.
+    </p>
+    <p class="paragraf">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur officia hic consequatur, deleniti ea
+        pariatur voluptatibus ducimus possimus minima animi unde deserunt eos fugiat, fuga voluptates magni
+        exercitationem soluta. Consequatur.
+    </p>
+    <script>
+        let paragraf = document.getElementById("pertama")
+        paragraf.style.backgroundColor = "blue"
+        paragraf.style.color = "#fff"
+
+        let paragraf = document.getElementsByClassName("paragraf")
+        paragraf(0).style.backgroundColor = "tomato"
+        paragraf(1).style.backgroundColor = "tomato"
+        paragraf(2).style.backgroundColor = "tomato"
+        paragraf(3).style.backgroundColor = "tomato"
+    </script>
+</body>
+
+</html>
